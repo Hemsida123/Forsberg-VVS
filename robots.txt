@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://forsbergvvs.se/sitemap.xml

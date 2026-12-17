@@ -1,0 +1,53 @@
+{
+  "domain": "https://forsbergvvs.se",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://forsbergvvs.se/ws/alt-imgs/w1200/f2f168a65c349fbf28574b51e6e88621.webp",
+      "role": "candidate",
+      "alt": "VVS från Forsbergs webbplats",
+      "file": "00-candidate.webp",
+      "key": "forsbergvvs"
+    },
+    {
+      "url": "https://forsbergvvs.se/ws/alt-imgs/w400/7ccc7570b7a0dd5aec21134a5f846c63.webp",
+      "role": "photo",
+      "alt": "VVS från Forsbergs webbplats",
+      "file": "01-photo.webp",
+      "key": "forsbergvvs"
+    },
+    {
+      "url": "https://forsbergvvs.se/ws/alt-imgs/w400/9889b3abef7a4f18ec7bb33573748f30.webp",
+      "role": "photo",
+      "alt": "VVS från Forsbergs webbplats",
+      "file": "02-photo.webp",
+      "key": "forsbergvvs"
+    },
+    {
+      "url": "https://forsbergvvs.se/ws/alt-imgs/w400/649ee8414a765bbdf810ce8529cd1a73.webp",
+      "role": "photo",
+      "alt": "VVS från Forsbergs webbplats",
+      "file": "03-photo.webp",
+      "key": "forsbergvvs"
+    },
+    {
+      "url": "https://forsbergvvs.se/ws/alt-imgs/w400/a2d0a0da9fbae945359bcfd73877c823.webp",
+      "role": "photo",
+      "alt": "VVS från Forsbergs webbplats",
+      "file": "04-photo.webp",
+      "key": "forsbergvvs"
+    },
+    {
+      "url": "https://forsbergvvs.se/ws/media-library/6b1efcaaa5e92269a33745943ca18380/logotyp-aukt-vvs-liggande.jpg",
+      "role": "photo",
+      "alt": "Säker vatten rörmokare uppsala",
+      "file": "05-photo.webp",
+      "key": "forsbergvvs"
+    }
+  ],
+  "rating": null,
+  "trustpilot": null,
+  "reco": null,
+  "quotes_source": null,
+  "video": null
+}
